@@ -8,3 +8,9 @@
 ## Interface d'administration
 * permettre de créer, éditer et supprimer des articles
 * permettre de choisir les articles publiés et ceux non
+
+***
+
+## Articles
+* permettre la mise en forme du texte
+* permettre d'insérer des images
